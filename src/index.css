@@ -1,0 +1,37 @@
+:root {
+  font-family: 'Comic Relief', 'Patrick Hand', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+
+
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #856D48;
+
+  background-image:
+    url('leafClipArt.png'),
+    url('leafClipArt.png');
+
+  background-repeat:
+    repeat-y,
+    repeat-y;
+
+  background-position:
+    left top,
+    right bottom;
+
+  background-size:
+    200px 200px,
+    200px 200px;
+}
+
+
