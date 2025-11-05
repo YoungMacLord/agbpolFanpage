@@ -9,6 +9,13 @@ function Navbar() {
                     <img src={leafLogo} alt="Leaf Logo"></img>
                     <span className='agbpolText'>a great big pile of leaves</span>
                 </a>
+
+                <div className="menu-container">
+                    <button className="menu-button">☰</button>
+                    <ul className="dropdown-menu">
+                        <li><a href="/about">About</a></li>
+                    </ul>
+                </div>
             </nav>
         </header>
     )
